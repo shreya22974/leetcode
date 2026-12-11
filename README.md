@@ -369,6 +369,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/shreya22974/leetcode/tree/master/0207-course-schedule) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/shreya22974/leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1615-maximal-network-rank](https://github.com/shreya22974/leetcode/tree/master/1615-maximal-network-rank) |
 | [1791-find-center-of-star-graph](https://github.com/shreya22974/leetcode/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
@@ -379,4 +380,5 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/shreya22974/leetcode/tree/master/0207-course-schedule) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/shreya22974/leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 <!---LeetCode Topics End-->

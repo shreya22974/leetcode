@@ -366,6 +366,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/shreya22974/leetcode/tree/master/0207-course-schedule) |
+| [1791-find-center-of-star-graph](https://github.com/shreya22974/leetcode/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |

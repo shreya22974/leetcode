@@ -51,6 +51,7 @@
 | [0120-triangle](https://github.com/shreya22974/leetcode/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/shreya22974/leetcode/tree/master/0139-word-break) |
 | [0174-dungeon-game](https://github.com/shreya22974/leetcode/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [0300-longest-increasing-subsequence](https://github.com/shreya22974/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shreya22974/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shreya22974/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -286,6 +287,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shreya22974/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -315,6 +317,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/shreya22974/leetcode/tree/master/0207-course-schedule) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -322,6 +325,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/shreya22974/leetcode/tree/master/0207-course-schedule) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -329,6 +333,7 @@
 |  |
 | ------- |
 | [0174-dungeon-game](https://github.com/shreya22974/leetcode/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1672-richest-customer-wealth](https://github.com/shreya22974/leetcode/tree/master/1672-richest-customer-wealth) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |

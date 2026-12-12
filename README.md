@@ -319,6 +319,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/shreya22974/leetcode/tree/master/0207-course-schedule) |
+| [0841-keys-and-rooms](https://github.com/shreya22974/leetcode/tree/master/0841-keys-and-rooms) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shreya22974/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -327,6 +328,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/shreya22974/leetcode/tree/master/0207-course-schedule) |
+| [0841-keys-and-rooms](https://github.com/shreya22974/leetcode/tree/master/0841-keys-and-rooms) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
@@ -374,6 +376,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/shreya22974/leetcode/tree/master/0207-course-schedule) |
+| [0841-keys-and-rooms](https://github.com/shreya22974/leetcode/tree/master/0841-keys-and-rooms) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/shreya22974/leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1615-maximal-network-rank](https://github.com/shreya22974/leetcode/tree/master/1615-maximal-network-rank) |
 | [1791-find-center-of-star-graph](https://github.com/shreya22974/leetcode/tree/master/1791-find-center-of-star-graph) |

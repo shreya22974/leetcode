@@ -50,6 +50,7 @@
 | [0051-n-queens](https://github.com/shreya22974/leetcode/tree/master/0051-n-queens) |
 | [0118-pascals-triangle](https://github.com/shreya22974/leetcode/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/shreya22974/leetcode/tree/master/0120-triangle) |
+| [0130-surrounded-regions](https://github.com/shreya22974/leetcode/tree/master/0130-surrounded-regions) |
 | [0139-word-break](https://github.com/shreya22974/leetcode/tree/master/0139-word-break) |
 | [0174-dungeon-game](https://github.com/shreya22974/leetcode/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
@@ -289,6 +290,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/shreya22974/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shreya22974/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -319,6 +321,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/shreya22974/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/shreya22974/leetcode/tree/master/0207-course-schedule) |
 | [0733-flood-fill](https://github.com/shreya22974/leetcode/tree/master/0733-flood-fill) |
@@ -329,6 +332,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/shreya22974/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/shreya22974/leetcode/tree/master/0207-course-schedule) |
 | [0733-flood-fill](https://github.com/shreya22974/leetcode/tree/master/0733-flood-fill) |
@@ -338,6 +342,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/shreya22974/leetcode/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/shreya22974/leetcode/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/shreya22974/leetcode/tree/master/0733-flood-fill) |

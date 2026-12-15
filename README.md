@@ -79,6 +79,7 @@
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/shreya22974/leetcode/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1672-richest-customer-wealth](https://github.com/shreya22974/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/shreya22974/leetcode/tree/master/1732-find-the-highest-altitude) |
+| [1992-find-all-groups-of-farmland](https://github.com/shreya22974/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shreya22974/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/shreya22974/leetcode/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/shreya22974/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -329,6 +330,7 @@
 | [0841-keys-and-rooms](https://github.com/shreya22974/leetcode/tree/master/0841-keys-and-rooms) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/shreya22974/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shreya22974/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
@@ -341,6 +343,7 @@
 | [0841-keys-and-rooms](https://github.com/shreya22974/leetcode/tree/master/0841-keys-and-rooms) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/shreya22974/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 |  |
@@ -351,6 +354,7 @@
 | [0733-flood-fill](https://github.com/shreya22974/leetcode/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1672-richest-customer-wealth](https://github.com/shreya22974/leetcode/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/shreya22974/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/shreya22974/leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shreya22974/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |

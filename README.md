@@ -70,6 +70,7 @@
 | [0747-largest-number-at-least-twice-of-others](https://github.com/shreya22974/leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0888-fair-candy-swap](https://github.com/shreya22974/leetcode/tree/master/0888-fair-candy-swap) |
 | [0994-rotting-oranges](https://github.com/shreya22974/leetcode/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/shreya22974/leetcode/tree/master/1020-number-of-enclaves) |
 | [1046-last-stone-weight](https://github.com/shreya22974/leetcode/tree/master/1046-last-stone-weight) |
 | [1048-longest-string-chain](https://github.com/shreya22974/leetcode/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/shreya22974/leetcode/tree/master/1049-last-stone-weight-ii) |
@@ -298,6 +299,7 @@
 | [0130-surrounded-regions](https://github.com/shreya22974/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/shreya22974/leetcode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/shreya22974/leetcode/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/shreya22974/leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shreya22974/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -335,6 +337,7 @@
 | [0695-max-area-of-island](https://github.com/shreya22974/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shreya22974/leetcode/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/shreya22974/leetcode/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/shreya22974/leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/shreya22974/leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -350,6 +353,7 @@
 | [0733-flood-fill](https://github.com/shreya22974/leetcode/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/shreya22974/leetcode/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/shreya22974/leetcode/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/shreya22974/leetcode/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shreya22974/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -365,6 +369,7 @@
 | [0695-max-area-of-island](https://github.com/shreya22974/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shreya22974/leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/shreya22974/leetcode/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/shreya22974/leetcode/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shreya22974/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1672-richest-customer-wealth](https://github.com/shreya22974/leetcode/tree/master/1672-richest-customer-wealth) |

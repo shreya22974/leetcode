@@ -361,6 +361,7 @@
 | [1254-number-of-closed-islands](https://github.com/shreya22974/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/shreya22974/leetcode/tree/master/1992-find-all-groups-of-farmland) |
+| [2608-shortest-cycle-in-a-graph](https://github.com/shreya22974/leetcode/tree/master/2608-shortest-cycle-in-a-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 |  |
@@ -421,6 +422,7 @@
 | [1615-maximal-network-rank](https://github.com/shreya22974/leetcode/tree/master/1615-maximal-network-rank) |
 | [1791-find-center-of-star-graph](https://github.com/shreya22974/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [2608-shortest-cycle-in-a-graph](https://github.com/shreya22974/leetcode/tree/master/2608-shortest-cycle-in-a-graph) |
 ## Topological Sort
 |  |
 | ------- |

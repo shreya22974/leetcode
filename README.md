@@ -313,6 +313,7 @@
 | [1559-detect-cycles-in-2d-grid](https://github.com/shreya22974/leetcode/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/shreya22974/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/shreya22974/leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search Tree
 |  |
@@ -353,6 +354,7 @@
 | [1559-detect-cycles-in-2d-grid](https://github.com/shreya22974/leetcode/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/shreya22974/leetcode/tree/master/1992-find-all-groups-of-farmland) |
+| [2685-count-the-number-of-complete-components](https://github.com/shreya22974/leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shreya22974/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
@@ -375,6 +377,7 @@
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/shreya22974/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2608-shortest-cycle-in-a-graph](https://github.com/shreya22974/leetcode/tree/master/2608-shortest-cycle-in-a-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/shreya22974/leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shreya22974/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 |  |
@@ -439,6 +442,7 @@
 | [1791-find-center-of-star-graph](https://github.com/shreya22974/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shreya22974/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2608-shortest-cycle-in-a-graph](https://github.com/shreya22974/leetcode/tree/master/2608-shortest-cycle-in-a-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/shreya22974/leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Topological Sort
 |  |
 | ------- |
